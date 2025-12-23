@@ -1,0 +1,4 @@
+git+https://github.com/YASSERRMD/KAIROS-ARK
+python-dotenv
+streamlit
+youtube-transcript-api
